@@ -1,0 +1,33 @@
+# Файлы с секретами
+.env
+.env.local
+.env.*.local
+
+# База данных (опционально, если не хотите выкладывать)
+database.db
+database/*.db
+
+# Файлы Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Виртуальное окружение
+venv/
+env/
+ENV/
+.env/
+
+# Логи
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Файлы состояния бота
+*.state
